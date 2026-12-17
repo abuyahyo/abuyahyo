@@ -20,7 +20,7 @@
 
 ## 📫 Боғланиш
 
-Telegram | Email | Портфолио (`havola`)
+[Telegram](https://t.me/AbuYahyo_Ismoil) | [Email](mailto:abu.yahyo.ismoil@gmail.com) | [Портфолио](https://github.com/abuyahyo/havola)
 
 ---
 
