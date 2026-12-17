@@ -1,18 +1,33 @@
-# Привет! Я Абу Яхъя 👋
+# Ассалому алайкум! Мен Абу Яҳё 👋
 
-**AI Automation & Vibe Coding | Java/Android Background | Arabic (Egyptian dialect)**
+**AI Automation • Web Development • Android • Arabic Language**
 
-Собираю быстрые прототипы и автоматизирую процессы с помощью ИИ-инструментов (Claude, Cursor, n8n). Пишу на Java/JS, знаю арабский (египетский диалект + MSA).
+Сунъий интеллект воситалари (Claude, Cursor, n8n) ёрдамида тезкор прототиплар яратаман ва жараёнларни автоматлаштираман. Java/JS дастурлаш тажрибасига эгаман, араб тилини (Миср лаҳжаси ва MSA) биламан.
 
-### 🚀 Мои ключевые проекты
+## 🚀 Асосий лойиҳалар
 
-*   **[Manzil (taksi)](https://github.com/abuyahyo/taksi)** — Полноценный Full-Stack сервис такси в реальном времени. Внутри: Node.js, React, Socket.io, карты Leaflet и интеграция платежей Payme/Click.
-*   **[AOD iOS-style](https://github.com/abuyahyo/aod-ios-style-android)** — Android-приложение на чистом Java без Gradle. Пример быстрой сборки UI с помощью ИИ-ассистентов (Vibe Coding).
+- **🚕 [manzil](https://github.com/abuyahyo/manzil)** — реал вақтда ишлайдиган Full-Stack такси хизмати (Node.js, React, Socket.io, Leaflet, Payme/Click).
+- **📖 [izoh](https://github.com/abuyahyo/izoh)** — ўзбек тилининг 35 491 сўзли, интернетсиз ишлайдиган изоҳли луғати ([Демо](https://abuyahyo.github.io/izoh/)).
+- **📗 [quron](https://github.com/abuyahyo/quron)** — қидирув ва офлайн (PWA) имкониятига эга Қуръони карим веб-иловаси.
+- **📚 [mojam](https://github.com/abuyahyo/mojam)** — 4 та луғат, арабча ўзаклар қидируви ва офлайн режимли луғат иловаси.
+- **📱 [aod-ios-style-android](https://github.com/abuyahyo/aod-ios-style-android)** — соф Java'да Gradle'сиз ёзилган iOS услубидаги Always-On Display Android иловаси.
 
-### 🛠 Что я умею
+## 🛠 Кўникмалар
 
-*   **AI & Automation:** n8n, Make, Claude, Cursor, API integration, Webhooks.
-*   **Development:** Node.js, Express, React, Java (Android), PostgreSQL (Supabase).
-*   **Languages:** Русский, Узбекский, Арабский (Египетский диалект, MSA).
+- **AI ва автоматлаштириш:** n8n, Make, Claude, Cursor, API integration, Webhooks
+- **Дастурлаш:** Node.js, Express, React, Java (Android), PostgreSQL (Supabase), HTML/CSS/JS (PWA)
+- **Тиллар:** Ўзбек, Рус, Араб (Миср лаҳжаси, MSA)
 
-📫 Связаться со мной: [Telegram](https://t.me/AbuYahyo_Ismoil) | [Email](mailto:abu.yahyo.ismoil@gmail.com) | [Портфолио (Havola)](https://abuyahyo.github.io/havola/)
+## 📫 Боғланиш
+
+Telegram | Email | Портфолио (`havola`)
+
+---
+
+## 🇬🇧 English
+
+# Assalamu alaikum! I'm Abu Yahyo 👋
+
+**AI Automation • Web Development • Android • Arabic Language**
+
+I build fast prototypes and automate workflows using AI tools (Claude, Cursor, n8n), with a background in Java/Android and web development.
