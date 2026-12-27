@@ -1,37 +1,42 @@
-# Salom, men Ismoil Dilmurod o'g'li
+# Salom, men Ismoil Dilmurod o‘g‘li
 
-**AI-Assisted Product Builder · Vibe Coding · Offline-First PWAs & Automation**
+### AI yordamida mahsulot yaratish · Offline-first PWA · Avtomatlashtirish
 
-Klassik qo‘lda kod yozishdan ko‘ra, AI vositalari (**Claude, Cursor**) va avtomatlashtirish (**n8n, Make, API/Webhooks**) yordamida g‘oyadan ishlaydigan, toza va foydali mahsulotlargacha olib borishga ixtisoslashganman. O‘zbek, rus va arab tillarida loyihalar yarataman.
+Foydali va foydalanish oson raqamli mahsulotlar yarataman — g‘oyadan ishlaydigan web-ilova yoki Android ilovasigacha. AI vositalaridan prototiplash va ishlab chiqishni tezlashtirishda foydalanaman. O‘zbek, rus va arab tillaridagi interfeyslar hamda internet cheklangan sharoitda ham ishlashi kerak bo‘lgan ilovalar bilan ishlayman.
 
-## Asosiy loyihalar
+## Tanlangan loyihalar
 
-| Loyiha | Tavsif | Texnologiyalar |
-| --- | --- | --- |
-| [**manzil**](https://github.com/abuyahyo/manzil) | Real vaqtdagi taksi platformasi: narx kelishuvi, GPS tasdiq (200 m), oila kuzatuv havolasi, Payme/Click, shaffof bloklash | React 19, Node.js, Express 5, Socket.io, PostgreSQL (RLS), Leaflet |
-| [**izoh**](https://github.com/abuyahyo/izoh) | O‘zbek tilining izohli lug‘ati — **48,461** tozalangan so‘z, lotin/kirill va arabcha RTL etimologiya | Vanilla SPA/PWA, Service Worker, 20+ Python ETL skriptlari |
-| [**mojam**](https://github.com/abuyahyo/mojam) | 4 ta lug‘at (*Lisan al-Arab, Maqayis, Mufradat, Bushro arab ↔ o‘zbek*) bo‘yicha birlashgan qidiruv | Lazy-loaded 47 MB JSON chunks, `roots.json` indeks, Offline PWA |
-| [**quron**](https://github.com/abuyahyo/quron) | 114 sura, 6,236 оят — ~12 KB tezkor yuklanish va arabcha o‘zak (root) qidiruvi | Zero-dependency PWA, Service Worker, `regression-test.js` |
-| [**bolamga**](https://github.com/abuyahyo/bolamga) | Bolalar uchun o‘zbekcha tovushli oflayn ilova (MP3 + 512×512 shaffof WebP) | Vanilla PWA, `fullscreen`, `ffmpeg`, Service Worker |
-| [**aod-ios-style-android**](https://github.com/abuyahyo/aod-ios-style-android) | Android uchun iOS uslubidagi Always-On Display va StandBy rejimi | Pure Java 8 (Gradlesiz, kutubxonalarsiz), GitHub Actions APK |
-| [**namoz**](https://github.com/abuyahyo/namoz) | Windows ish stoli uchun yengil oflayn namoz vaqtlari vidjeti | PowerShell + WPF, VBScript, Aladhan API |
+- **[Manzil](https://github.com/abuyahyo/manzil)** — yo‘lovchi narx taklif qiladigan real vaqt taksi platformasi. React, Vite, Node.js, Express, Socket.IO, PostgreSQL va Leaflet; backend/frontend testlari va GitHub Actions CI mavjud.
+- **[Izoh](https://github.com/abuyahyo/izoh)** — 48 430 ta so‘zli o‘zbekcha izohli lug‘at. OCR/Wiktionary ma’lumotlarini tozalash va Python ETL, lotin-kirill qidiruvi hamda offline PWA.
+- **[Muhim](https://github.com/abuyahyo/muhim)** — namoz vaqtlari, hijriy sana va muhim kunlar uchun ko‘p tilli PWA; Android WebView ilovasi va bosh ekran vidjetlari ham bor. Hisoblash modullari testlar va GitHub Actions orqali tekshiriladi.
+- **[AOD — Android uchun Always-On Display](https://github.com/abuyahyo/aod-ios-style-android)** — sof Java’da yaratilgan AOD va StandBy ilovasi. Android servis va sensorlari; GitHub Actions orqali APK build va release.
+- **[Mojam](https://github.com/abuyahyo/mojam)** — uchta klassik arab lug‘ati va arabcha–o‘zbekcha Bushro lug‘atini birlashtirgan qidiruv PWA’si. Arabcha matnni me’yorlash, o‘zak bo‘yicha qidirish va katta ma’lumotlarni bo‘lib yuklash.
 
 ## Boshqa loyihalar
 
-- [**muhim**](https://github.com/abuyahyo/muhim) — ko‘p tilli savol-javob ilovasi (PWA + Android / F-Droid tayyorgarligi, testlar).
-- [**buxoriy**](https://github.com/abuyahyo/buxoriy) — Imom Buxoriy «Sahih» to‘plami (30+ Python ma’lumotlar quvuri va qidiruv).
-- [**ovqat**](https://github.com/abuyahyo/ovqat) — Cloudflare Workers (`worker.js`, `wrangler.toml`) asosidagi PWA.
-- [**said**](https://github.com/abuyahyo/said) — SAID academy o‘quv markazining rasmiy veb-sayti (custom `CNAME`, Worker, SEO).
-- [**alloh**](https://github.com/abuyahyo/alloh), [**qirq-hadis**](https://github.com/abuyahyo/qirq-hadis), [**zikr**](https://github.com/abuyahyo/zikr), [**havola**](https://github.com/abuyahyo/havola) — oflayn ta’limiy PWA loyihalar va portfel sahifasi.
+- **[Quron](https://github.com/abuyahyo/quron)** — arab matni, o‘zbekcha tarjima, qidiruv va oflayn o‘qish imkoniyatlariga ega PWA.
+- **[Buxoriy](https://github.com/abuyahyo/buxoriy)** — Sahih al-Buxoriy to‘plamining o‘zbekcha va arabcha o‘quv ilovalari.
+- **[Alloh](https://github.com/abuyahyo/alloh)** — ma’nolar, dalillar, kalligrafiya va audio bilan taqdim etilgan ismlar to‘plami.
+- **[Zikr](https://github.com/abuyahyo/zikr)** — arabcha zikr va duolar, o‘zbekcha tarjima hamda lotin-kirill ko‘rinishlari.
+- **[Bolamga](https://github.com/abuyahyo/bolamga)** — bolalar uchun o‘zbekcha tovushlarni tinglash va topish o‘yini.
+- **[SAID academy](https://github.com/abuyahyo/said)** — o‘quv markazining uch tilli sayti; Cloudflare Worker orqali ariza yuborish integratsiyasi.
+- **[Ovqat](https://github.com/abuyahyo/ovqat)** — mavjud masalliqlardan taom va retsept taklif qiluvchi ilova; Gemini API Cloudflare Worker orqali ulanadi.
+- **[Otamga](https://github.com/abuyahyo/otamga)** — Qur’on sahifalarini ko‘rish va oyatlarni audio tinglash uchun web-ilova.
+- **[Qirq hadis](https://github.com/abuyahyo/qirq-hadis)** — arabcha matn va o‘zbekcha tarjimali hadis o‘quvchi; qidiruv va brauzer testlari mavjud.
+- **[Havola](https://github.com/abuyahyo/havola)** — o‘zbekcha va arabcha ko‘rinishlari bor resurslar katalogi.
 
-## Ko‘nikmalar va tillar
+## Texnologiyalar
 
-- **Yondashuv:** Vibe Coding (Claude, Cursor), tezkor prototiplash, minimal UI/UX, mobil testlash, Git/GitHub, Termux (Android).
-- **Avtomatlashtirish va asboblar:** n8n, Make, API/Webhooks, Python 3 skriptlari, `ffmpeg`, Cloudflare Workers.
-- **Tillar:** O‘zbek tili (ona tili — lotin va kirill), Rus tili (yaxshi), Arab tili (Misr lahjasi va adabiy til / MSA).
+- **Web va PWA:** HTML, CSS, JavaScript, React, Vite, Service Worker
+- **Backend va integratsiyalar:** Node.js, Express, PostgreSQL, Socket.IO, Cloudflare Workers, API va webhook’lar
+- **Ma’lumotlar va Android:** Python ETL, JSON indekslash, Java, Android SDK
+
+## Tillar
+
+O‘zbek (lotin va kirill), rus, arab.
 
 ## Aloqa
 
-- **Telegram:** [t.me/AbuYahyo_Ismoil](https://t.me/AbuYahyo_Ismoil)
+- **Telegram:** [@AbuYahyo_Ismoil](https://t.me/AbuYahyo_Ismoil)
 - **Email:** [abu.yahyo.ismoil@gmail.com](mailto:abu.yahyo.ismoil@gmail.com)
-- **Portfolio:** [abuyahyo.github.io/havola](https://abuyahyo.github.io/havola/)
+- **Portfolio:** [Havola](https://abuyahyo.github.io/havola/)
