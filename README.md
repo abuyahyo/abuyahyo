@@ -31,4 +31,4 @@ HTML/CSS/JS (PWA) · Python · Node.js / Express / Socket.io · React / Vite · 
 
 ## Aloqa
 
-Telegram: [@AbuYahyo_Ismoil](https://t.me/AbuYahyo_Ismoil) · Email: abu.yahyo.ismoil@gmail.com · Katalog: [havola](https://abuyahyo.github.io/havola/)
+Telegram: [@AbuYahyo_Ismoil](https://t.me/AbuYahyo_Ismoil) · [LinkedIn](https://www.linkedin.com/in/abuyahyo) · Email: abu.yahyo.ismoil@gmail.com · Katalog: [havola](https://abuyahyo.github.io/havola/)
