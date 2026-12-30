@@ -11,7 +11,7 @@
 | [Izoh](https://abuyahyo.github.io/izoh/) | O‘zbek tilining izohli lug‘ati — 48 430 ta so‘z, lotin/kirill qidiruv, oflayn SPA. [Kod](https://github.com/abuyahyo/izoh) | Web (PWA) |
 | [Buxoriy](https://abuyahyo.github.io/buxoriy/) | Sahihul Buxoriy: 97 kitob, 7 558 hadis, o‘zbekcha va arabcha (`ar/`), oflayn. [Kod](https://github.com/abuyahyo/buxoriy) | Web (PWA) |
 | [Qur’on](https://abuyahyo.github.io/quron/) | 114 sura, 6 236 oyat, tarjima/tafsir va arabcha o‘zak bo‘yicha qidiruv. [Kod](https://github.com/abuyahyo/quron) | Web (PWA) |
-| [Mo‘jam](https://abuyahyo.github.io/mojam/) | 3 klassik arab lug‘ati (*Lisan al-Arab*, *Maqayis*, *Mufradat*) va *Bushro*. [Kod](https://github.com/abuyahyo/mojam) | Web (PWA) |
+| [Arab](https://abuyahyo.github.io/arab/) | Arabcha ↔ o‘zbekcha oflayn lug‘at (*Bushro* bazasi, lotin/kirill). [Kod](https://github.com/abuyahyo/arab) | Web (PWA) |
 | [Muhim](https://abuyahyo.github.io/muhim/) | Namoz vaqtlari, hijriy sana, muhim kunlar va Android bosh ekran vidjetlari. [Kod](https://github.com/abuyahyo/muhim) | Web · Android |
 | [Allohning ismlari](https://abuyahyo.github.io/alloh/) | 100 go‘zal ism, audio tilovat va SVG kalligrafiya (`uz/` va `ar/`). [Kod](https://github.com/abuyahyo/alloh) | Web (PWA) |
 | [Manzil](https://github.com/abuyahyo/manzil) | Real vaqt taksi platformasi: narx taklifi, chat va GPS kuzatuv (full-stack) | Web (PWA) |
